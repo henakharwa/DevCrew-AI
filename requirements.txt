@@ -1,0 +1,11 @@
+langgraph
+langchain
+pydantic
+fastapi
+uvicorn
+pytest
+ruff
+mypy
+bandit
+semgrep
+python-dotenv

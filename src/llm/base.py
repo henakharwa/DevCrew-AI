@@ -1,0 +1,1 @@
+"""LLMProvider abstract interface."""

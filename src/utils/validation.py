@@ -1,0 +1,1 @@
+"""Shared Pydantic validation helpers."""
